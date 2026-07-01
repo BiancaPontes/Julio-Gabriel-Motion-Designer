@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Khand:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --brand-green-100: #66F23F;  
+    --background-black80: #1c1d1b;
+    --text-primary: #FBFBFB;
+    --text-secondary: #E2E2E2;
+    --text-tertiary: #999999;
+    --font-primary: "Roboto", sans-serif;
+}
+
+body{
+    background-color: var(--background-black80);
+    color: var(--text-secondary);
+    margin:0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+}
+
+main {
+    flex: 1;
+}

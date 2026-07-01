@@ -1,0 +1,57 @@
+.video01,
+.video02,
+.video03,
+.video04 {
+    position: relative;
+    padding: 0.5rem;
+}
+
+.video01 h1, .video03 h1 {
+    margin: 0;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-family: "Khand", sans-serif;
+    font-size: 6rem;
+    padding-left: 5rem;
+    z-index: 2;
+    color: var(--brand-green-100);
+}
+
+.video02 h1, .video04 h1 {
+    position: absolute;
+    right: 3rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--brand-green-100);
+    margin: 0;
+    font-family: "Khand", sans-serif;
+    font-size: 6rem;
+    text-align: right;
+    z-index: 2;
+}
+
+.text-direita {
+    position: absolute;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.video01 img, .video02 img, .video03 img, .video04 img {
+    display: block;
+    width: 100%;
+    height: auto;
+    filter: brightness(50%);
+    transition: filter 0.5s ease-in-out;
+    z-index: 1;
+}
+
+.video01 img:hover, .video02 img:hover, .video03 img:hover, .video04 img:hover {
+    filter: brightness(100%);
+}
+
+.video01-mobile {
+    display: none;
+}
+
+

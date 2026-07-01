@@ -1,0 +1,33 @@
+
+@import url(global.css);
+
+header{
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid;
+    border-color: var(--text-tertiary);
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+header ul{
+    display: flex;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding: 0.5rem 2rem;
+    list-style: none;
+}
+
+header img{
+    padding: 1rem;
+    width: 40px;
+}
+
+header button{
+    padding: 0.3;
+    background: none;
+    border: none;
+    color: var(--text-secondary);
+    font-family: "Roboto";
+    font-size: medium;
+}
